@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dispatcher — BackHaul</title>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="wrap">
+        <a class="brand" href="/">
+          <svg class="glyph" viewBox="0 0 26 26" fill="none">
+            <rect x="1" y="8" width="15" height="10" rx="2" stroke="#35D6A0" stroke-width="2"/>
+            <path d="M16 11h4l4 4v3h-8z" stroke="#35D6A0" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="7" cy="20" r="2.5" fill="#16211E" stroke="#35D6A0" stroke-width="2"/>
+            <circle cx="19" cy="20" r="2.5" fill="#16211E" stroke="#35D6A0" stroke-width="2"/>
+          </svg>
+          BackHaul
+        </a>
+        <div class="nav-links">
+          <a href="/">Home</a>
+          <a href="/ship.html">Post a shipment</a>
+          <a href="/dispatch.html" class="active">Dispatcher</a>
+          <a href="/auth.html">Sign up</a>
+        </div>
+      </div>
+    </nav>
+
+    <div id="map"></div>
+    <div id="card" class="match-card" hidden></div>
+    <div id="toast" class="toast" hidden></div>
+  </body>
+</html>

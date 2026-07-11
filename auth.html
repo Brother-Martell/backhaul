@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign up — BackHaul</title>
+    <script type="module" src="/src/auth.js"></script>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="wrap">
+        <a class="brand" href="/">
+          <svg class="glyph" viewBox="0 0 26 26" fill="none">
+            <rect x="1" y="8" width="15" height="10" rx="2" stroke="#35D6A0" stroke-width="2"/>
+            <path d="M16 11h4l4 4v3h-8z" stroke="#35D6A0" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="7" cy="20" r="2.5" fill="#16211E" stroke="#35D6A0" stroke-width="2"/>
+            <circle cx="19" cy="20" r="2.5" fill="#16211E" stroke="#35D6A0" stroke-width="2"/>
+          </svg>
+          BackHaul
+        </a>
+        <div class="nav-links">
+          <a href="/">Home</a>
+          <a href="/ship.html">Post a shipment</a>
+          <a href="/dispatch.html">Dispatcher</a>
+          <a href="/auth.html" class="active">Sign up</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="auth-split">
+      <!-- LEFT: dark brand panel -->
+      <aside class="auth-aside">
+        <div class="aside-content">
+          <span class="eyebrow on-dark">BackHaul // accounts</span>
+          <h2>Every empty road has two sides.</h2>
+          <p class="aside-sub">The contractor who owns the return leg. The driver who runs it. Set up whichever you are and start filling empty trucks along the corridor.</p>
+          <hr class="lane" style="margin: 30px 0 26px; max-width: 220px;" />
+          <div class="aside-roles">
+            <div class="aside-role">
+              <div class="ar-ic">
+                <svg width="22" height="22" viewBox="0 0 26 26" fill="none">
+                  <rect x="1" y="8" width="15" height="10" rx="2" stroke="#35D6A0" stroke-width="2"/>
+                  <path d="M16 11h4l4 4v3h-8z" stroke="#35D6A0" stroke-width="2" stroke-linejoin="round"/>
+                  <circle cx="7" cy="20" r="2.2" fill="#16211E" stroke="#35D6A0" stroke-width="2"/>
+                  <circle cx="19" cy="20" r="2.2" fill="#16211E" stroke="#35D6A0" stroke-width="2"/>
+                </svg>
+              </div>
+              <div><div class="ar-t">Contractors</div><div class="ar-s">Earn on the trip home</div></div>
+            </div>
+            <div class="aside-role">
+              <div class="ar-ic">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="#35D6A0" stroke-width="2"/>
+                  <circle cx="12" cy="12" r="2.5" stroke="#35D6A0" stroke-width="2"/>
+                  <path d="M12 3.5v6M4.2 16.5l5-3M19.8 16.5l-5-3" stroke="#35D6A0" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div><div class="ar-t">Drivers</div><div class="ar-s">Get matched on your route</div></div>
+            </div>
+          </div>
+        </div>
+
+        <svg class="aside-road" viewBox="0 0 340 200" fill="none">
+          <line x1="10" y1="120" x2="330" y2="120" stroke="#2C3D37" stroke-width="14" stroke-linecap="round"/>
+          <line x1="24" y1="120" x2="316" y2="120" stroke="#35D6A0" stroke-width="2.5" stroke-dasharray="12 14"/>
+          <circle cx="30" cy="120" r="10" fill="#16211E" stroke="#35D6A0" stroke-width="2.5"/>
+          <circle cx="310" cy="120" r="10" fill="#16211E" stroke="#35D6A0" stroke-width="2.5"/>
+        </svg>
+      </aside>
+
+      <!-- RIGHT: form -->
+      <main class="auth-main">
+        <div class="auth-col">
+          <!-- FORM CARD -->
+          <div id="auth-card">
+            <h2 id="intro-title">Create your account</h2>
+            <p class="sub" id="intro-sub">Set up as a contractor or a driver.</p>
+
+            <div class="tabs">
+              <button class="tab active" id="tab-signup">Create account</button>
+              <button class="tab" id="tab-login">Log in</button>
+            </div>
+
+            <div id="role-block" class="stack" style="margin-bottom: 18px;">
+              <span style="font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);">I am a</span>
+              <div class="segmented">
+                <div class="seg active" id="seg-contractor" data-role="contractor">
+                  <svg class="seg-ic" viewBox="0 0 26 26" fill="none">
+                    <rect x="1" y="8" width="15" height="10" rx="2" stroke="currentColor" stroke-width="2"/>
+                    <path d="M16 11h4l4 4v3h-8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    <circle cx="7" cy="20" r="2.2" fill="#fff" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="19" cy="20" r="2.2" fill="#fff" stroke="currentColor" stroke-width="2"/>
+                  </svg>
+                  <div>
+                    <div class="r-title">Contractor</div>
+                    <div class="r-sub">I run trucks and haul loads</div>
+                  </div>
+                </div>
+                <div class="seg" id="seg-driver" data-role="driver">
+                  <svg class="seg-ic" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 3.5v6M4.2 16.5l5-3M19.8 16.5l-5-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                  <div>
+                    <div class="r-title">Driver</div>
+                    <div class="r-sub">I drive the return legs</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="stack">
+              <div class="field signup-only">
+                <label for="name">Full name</label>
+                <input id="name" type="text" placeholder="e.g. Marlon Brown" />
+              </div>
+              <div class="field signup-only" id="company-field">
+                <label for="company">Company</label>
+                <input id="company" type="text" placeholder="e.g. Brown Aggregates Ltd" />
+              </div>
+              <div class="field signup-only driver-only" id="vehicle-field" hidden>
+                <label for="vehicle">Vehicle type</label>
+                <select id="vehicle">
+                  <option value="flatbed">Flatbed</option>
+                  <option value="tipper">Tipper</option>
+                  <option value="mixer">Mixer</option>
+                  <option value="box">Box truck</option>
+                </select>
+              </div>
+              <div class="field signup-only driver-only" id="plate-field" hidden>
+                <label for="plate">Plate</label>
+                <input id="plate" type="text" placeholder="e.g. CV 4821" />
+              </div>
+              <div class="field signup-only">
+                <label for="phone">Phone (optional)</label>
+                <input id="phone" type="tel" placeholder="876-555-0000" />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="you@company.com" />
+              </div>
+              <div class="field">
+                <label for="password">Password</label>
+                <input id="password" type="password" placeholder="At least 6 characters" />
+              </div>
+              <button id="submit" class="btn btn-primary btn-block">Create account</button>
+            </div>
+
+            <div id="msg" class="form-msg" hidden></div>
+            <p class="auth-hint">By continuing you agree to move loads that are actually on the way.</p>
+          </div>
+
+          <!-- SUCCESS CARD -->
+          <div id="done-card" class="docket" hidden>
+            <div class="docket-head">
+              <span class="tag" id="done-tag">Account // active</span>
+              <h3 id="done-title">You're in</h3>
+            </div>
+            <div class="docket-perf"></div>
+            <div class="docket-body">
+              <p id="done-body" style="margin:0 0 18px;color:var(--ink-soft);"></p>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <a class="btn btn-primary" href="/dispatch.html">Open dispatcher</a>
+                <a class="btn btn-outline" href="/ship.html" style="color:var(--haul);border-color:var(--line);">Post a shipment</a>
+              </div>
+              <button id="signout" class="tab" style="margin-top:16px;color:var(--ink-soft);">Sign out</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

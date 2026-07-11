@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BackHaul — fill the empty leg</title>
+    <script type="module" src="/src/home.js"></script>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="wrap">
+        <a class="brand" href="/">
+          <svg class="glyph" viewBox="0 0 26 26" fill="none">
+            <rect x="1" y="8" width="15" height="10" rx="2" stroke="#35D6A0" stroke-width="2"/>
+            <path d="M16 11h4l4 4v3h-8z" stroke="#35D6A0" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="7" cy="20" r="2.5" fill="#16211E" stroke="#35D6A0" stroke-width="2"/>
+            <circle cx="19" cy="20" r="2.5" fill="#16211E" stroke="#35D6A0" stroke-width="2"/>
+          </svg>
+          BackHaul
+        </a>
+        <div class="nav-links">
+          <a href="/" class="active">Home</a>
+          <a href="/ship.html">Post a shipment</a>
+          <a href="/dispatch.html">Dispatcher</a>
+          <a href="/auth.html">Sign up</a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow on-dark">Jamaica // industrial backhaul</span>
+          <h1 class="reveal">Half our haul trucks drive home <span class="hi">empty.</span> BackHaul fills them.</h1>
+          <p class="sub reveal d1">A truck just dropped its load and is heading back to the depot with nothing in the bed. If your shipment is on that road, it rides for a fraction of the cost — and the driver earns on a trip that paid nothing.</p>
+          <div class="hero-cta reveal d2">
+            <a class="btn btn-lane" href="/ship.html">Post a shipment</a>
+            <a class="btn btn-outline" href="/dispatch.html">Open the dispatcher</a>
+          </div>
+          <div class="stat-strip">
+            <div class="stat"><div class="n">~50%</div><div class="l">of haul trips run empty</div></div>
+            <div class="stat"><div class="n">1 tap</div><div class="l">to match a returning truck</div></div>
+            <div class="stat"><div class="n">15%</div><div class="l">fee on value that didn't exist</div></div>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <svg viewBox="0 0 380 220" width="100%" fill="none" role="img" aria-label="A truck's empty return leg being filled by a shipment along the way">
+            <text x="10" y="26" fill="#93A29C" font-family="Space Mono, monospace" font-size="11" letter-spacing="1.5">RETURN LEG // HIGHWAY 2000</text>
+            <line x1="20" y1="150" x2="360" y2="150" stroke="#2C3D37" stroke-width="10" stroke-linecap="round"/>
+            <line x1="30" y1="150" x2="350" y2="150" stroke="#35D6A0" stroke-width="2" stroke-dasharray="10 12"/>
+            <circle cx="40" cy="150" r="9" fill="#16211E" stroke="#35D6A0" stroke-width="2.5"/>
+            <circle cx="340" cy="150" r="9" fill="#16211E" stroke="#35D6A0" stroke-width="2.5"/>
+            <text x="40" y="182" fill="#B9C5C0" font-family="Space Mono, monospace" font-size="11" text-anchor="middle">DEPOT</text>
+            <text x="340" y="182" fill="#B9C5C0" font-family="Space Mono, monospace" font-size="11" text-anchor="middle">DROP SITE</text>
+            <g>
+              <rect x="150" y="96" width="80" height="34" rx="6" fill="#0F6E56"/>
+              <text x="190" y="117" fill="#fff" font-family="Space Grotesk, sans-serif" font-weight="600" font-size="13" text-anchor="middle">+ rebar</text>
+              <line x1="190" y1="130" x2="190" y2="141" stroke="#F2A100" stroke-width="2" stroke-dasharray="3 3"/>
+              <circle cx="190" cy="150" r="6" fill="#F2A100"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap">
+        <span class="eyebrow">How it works</span>
+        <h2>Three steps, one road.</h2>
+        <p class="lead">The truck was already making this trip. BackHaul just finds the load that fits on the way.</p>
+        <div class="steps">
+          <div class="step">
+            <div class="num">01 // DISPATCH</div>
+            <h3>Log the return leg</h3>
+            <p>A contractor's truck drops its load and logs the empty trip back to the depot or quarry.</p>
+          </div>
+          <div class="step">
+            <div class="num">02 // POST</div>
+            <h3>Post a micro-load</h3>
+            <p>A hardware store or builder posts a small job — a few bundles of rebar that need to move up the road.</p>
+          </div>
+          <div class="step">
+            <div class="num">03 // MATCH</div>
+            <h3>Fill it on the way home</h3>
+            <p>If the load sits along the return route, the truck pulls in, picks up, and both sides split the win.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="lane muted" style="max-width: 1120px; margin: 0 auto;" />
+
+    <section class="section">
+      <div class="wrap">
+        <span class="eyebrow">Who it's for</span>
+        <h2>Everyone on the corridor wins.</h2>
+        <div class="cards3" style="margin-top: 28px;">
+          <div class="mini">
+            <div class="role">Contractors</div>
+            <h3>Earn on the empty run</h3>
+            <p>The trip home used to pay nothing. Now it covers its own fuel and then some.</p>
+          </div>
+          <div class="mini">
+            <div class="role">Hardware &amp; builders</div>
+            <h3>Freight at a fraction</h3>
+            <p>Skip the cost of dispatching a truck specially. Ride one that's already passing your door.</p>
+          </div>
+          <div class="mini">
+            <div class="role">The corridor</div>
+            <h3>Fewer empty trucks</h3>
+            <p>Every filled return leg is one less deadhead truck adding to Highway 2000 traffic.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap">
+        <span class="brand">BackHaul</span>
+        <small>Island logistics, with a twist. Built in Jamaica.</small>
+      </div>
+    </footer>
+  </body>
+</html>

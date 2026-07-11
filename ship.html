@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Post a shipment — BackHaul</title>
+    <script type="module" src="/src/ship.js"></script>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="wrap">
+        <a class="brand" href="/">
+          <svg class="glyph" viewBox="0 0 26 26" fill="none">
+            <rect x="1" y="8" width="15" height="10" rx="2" stroke="#35D6A0" stroke-width="2"/>
+            <path d="M16 11h4l4 4v3h-8z" stroke="#35D6A0" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="7" cy="20" r="2.5" fill="#16211E" stroke="#35D6A0" stroke-width="2"/>
+            <circle cx="19" cy="20" r="2.5" fill="#16211E" stroke="#35D6A0" stroke-width="2"/>
+          </svg>
+          BackHaul
+        </a>
+        <div class="nav-links">
+          <a href="/">Home</a>
+          <a href="/ship.html" class="active">Post a shipment</a>
+          <a href="/dispatch.html">Dispatcher</a>
+          <a href="/auth.html">Sign up</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="form-page">
+      <div class="wrap" style="max-width: 640px;">
+        <span class="eyebrow">Shipper</span>
+        <h2 style="font-size: 32px; margin: 10px 0 6px;">Post a shipment</h2>
+        <p style="color: var(--ink-soft); margin: 0 0 28px;">Tell us what needs to move and where. We'll match it to a truck already heading that way.</p>
+
+        <!-- FORM -->
+        <div id="form-card" class="docket">
+          <div class="docket-head">
+            <span class="tag">Shipper // new manifest</span>
+            <h3>Load details</h3>
+          </div>
+          <div class="docket-perf"></div>
+          <div class="docket-body">
+            <div class="form-grid">
+              <div class="field full">
+                <label for="shipper">Company name</label>
+                <input id="shipper" type="text" placeholder="e.g. Old Harbour Hardware" />
+              </div>
+
+              <div class="field">
+                <label for="cargo">Cargo type</label>
+                <select id="cargo">
+                  <optgroup label="Flatbed loads">
+                    <option value="rebar">Rebar</option>
+                    <option value="lumber">Lumber</option>
+                    <option value="steel">Steel</option>
+                    <option value="blocks">Blocks</option>
+                    <option value="hardware">Hardware</option>
+                  </optgroup>
+                  <optgroup label="Tipper loads">
+                    <option value="aggregate">Aggregate</option>
+                    <option value="sand">Sand</option>
+                    <option value="gravel">Gravel</option>
+                    <option value="marl">Marl</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="load">Load size (units)</label>
+                <input id="load" type="number" min="1" value="2" />
+              </div>
+
+              <div class="field">
+                <label for="pickup">Pick up in</label>
+                <select id="pickup"></select>
+              </div>
+
+              <div class="field">
+                <label for="drop">Drop off in</label>
+                <select id="drop"></select>
+              </div>
+
+              <div class="field">
+                <label for="offer">Offer (J$)</label>
+                <input id="offer" type="number" min="0" step="100" value="3000" />
+              </div>
+
+              <div class="field">
+                <label for="window">Ready window</label>
+                <select id="window">
+                  <option value="3">Next 3 hours</option>
+                  <option value="6">Next 6 hours</option>
+                  <option value="24">Today</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button id="post" class="btn btn-primary btn-block">Post shipment</button>
+            </div>
+            <div id="msg" class="form-msg" hidden></div>
+          </div>
+        </div>
+
+        <!-- SUCCESS -->
+        <div id="success-card" class="docket" hidden>
+          <div class="docket-head">
+            <span class="tag">Posted // watching the road</span>
+            <h3>Shipment is live</h3>
+          </div>
+          <div class="docket-perf"></div>
+          <div class="docket-body">
+            <div class="docket-row"><span class="k">Shipper</span><span class="v" id="s-shipper"></span></div>
+            <div class="docket-row"><span class="k">Cargo</span><span class="v" id="s-cargo"></span></div>
+            <div class="docket-row"><span class="k">Route</span><span class="v" id="s-route"></span></div>
+            <div class="docket-row"><span class="k">Offer</span><span class="v big" id="s-offer"></span></div>
+            <p style="color: var(--ink-soft); font-size: 14px; margin: 18px 0 0;">Watching for a truck heading your way. Open the dispatcher to see it match in real time.</p>
+            <div style="display: flex; gap: 10px; margin-top: 18px;">
+              <a class="btn btn-primary" href="/dispatch.html">Open dispatcher</a>
+              <button id="another" class="btn btn-outline" style="color: var(--haul); border-color: var(--line);">Post another</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
